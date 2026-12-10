@@ -1,0 +1,16 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Duolingo Automation - No Login Needed" verbose="1">
+  <listeners>
+    <listener class-name="com.abirami.duolingo.listeners.TestListener"/>
+  </listeners>
+  <test name="Tests that need no account">
+    <groups>
+      <run>
+        <include name="nologin"/>
+      </run>
+    </groups>
+    <packages>
+      <package name="com.abirami.duolingo.tests"/>
+    </packages>
+  </test>
+</suite>

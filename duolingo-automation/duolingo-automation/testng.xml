@@ -1,0 +1,20 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Duolingo Automation - Full Suite" verbose="1">
+  <listeners>
+    <listener class-name="com.abirami.duolingo.listeners.TestListener"/>
+  </listeners>
+  <test name="All 10 Modules">
+    <classes>
+      <class name="com.abirami.duolingo.tests.SignUpTests"/>
+      <class name="com.abirami.duolingo.tests.LoginTests"/>
+      <class name="com.abirami.duolingo.tests.LanguageSelectionTests"/>
+      <class name="com.abirami.duolingo.tests.LearningPracticeTests"/>
+      <class name="com.abirami.duolingo.tests.SpellingAnswerValidationTests"/>
+      <class name="com.abirami.duolingo.tests.DailyGoalSettingTests"/>
+      <class name="com.abirami.duolingo.tests.ReminderNotificationTests"/>
+      <class name="com.abirami.duolingo.tests.NavigationTests"/>
+      <class name="com.abirami.duolingo.tests.ExitUsabilityTests"/>
+      <class name="com.abirami.duolingo.tests.XpProgressTrackingTests"/>
+    </classes>
+  </test>
+</suite>
